@@ -1,0 +1,30 @@
+# --- Ambiente Virtual (venv) ---
+venv/
+.venv/
+env/
+ENV/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+develop-eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+
+# --- IDEs (VS Code, PyCharm) ---
+.vscode/
+.idea/
+
+# --- Configurações/Secrets ---
+.env
+.secrets
+*.log
+
